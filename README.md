@@ -1,15 +1,11 @@
 ### Salut, moi c'est Adam 👋
 
-SEO Lead & analyste GEO (Generative Engine Optimization) — je décortique comment
-les LLMs (ChatGPT, Perplexity, Google AI Overviews) choisissent leurs sources,
-et je construis les outils pour le mesurer et l'exploiter.
+SEO Lead & analyste GEO.
 
 🔭 **En ce moment** : [LLM Radar](https://github.com/adambouadjadj/LLM-Radar) — monitoring de
 visibilité de marque dans les réponses des LLMs.
 
 ✍️ J'écris sur le GEO/SEO technique sur [adam-bouadjadj.com](https://adam-bouadjadj.com)
-
----
 
 **🛠️ SEO Ops Toolkit** *(repo privé — contient des éléments propres à mon employeur actuel)*
 
@@ -22,8 +18,6 @@ Suite d'automatisation SEO que j'ai conçue et que je maintiens en interne :
 - Automatisation de redirections via browser automation (Playwright)
 
 Stack : Python, Flask, Playwright, Google APIs, pandas
-
----
 
 **Projets publics**
 - [LLM Radar](https://github.com/adambouadjadj/LLM-Radar) — monitoring de visibilité de marque dans les LLMs
